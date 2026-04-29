@@ -3,7 +3,7 @@ import java.awt.*;
 import java.awt.image.BufferedImage;
 import java.io.IOException;
 import javax.imageio.ImageIO;
-
+//This class is from internet search
 public class SnowmanBoard extends JPanel {
     private static final int ROWS = 4;
     private static final int COLS = 5;
